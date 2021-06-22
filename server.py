@@ -664,6 +664,8 @@ class Main:
 if __name__ == '__main__':
     import argparse
 
+import utils.transport
+import utils.session
     argparser = argparse.ArgumentParser()
     argparser.add_argument('--ip', default='0.0.0.0')
     argparser.add_argument('--port', type=int, default=8888)
